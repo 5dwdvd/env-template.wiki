@@ -1,5 +1,9 @@
 # env-template
 ```
+git clone https://github.com/5dwdvd/env-template .
+```
+
+```
 package/
 ├─ __main__.py
 ├─ plot.py
